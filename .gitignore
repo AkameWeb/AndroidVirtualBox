@@ -1,0 +1,4 @@
+/target
+/vms.json
+*.qcow2
+*.iso
