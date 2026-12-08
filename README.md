@@ -31,7 +31,15 @@
 * **Android SDK (Command Line Tools)** — скачать можно с официального сайта Android Developer.
 * **JDK 17 или выше** (например, Microsoft OpenJDK 21) — необходим для работы `avdmanager`.
 * Скачанные системные образы (например, `system-images;android-34;google_apis;x86_64`).
+  
+---
+##  Инструкция по запуску и особенности работы
 
+1. Убедитесь, что у вас установлен Rust (`cargo`).
+2. Склонируйте репозиторий и перейдите в папку проекта.
+3. Соберите и запустите программу:
+   ```bash
+   cargo run
 ---
 
 ##  Сложности запуска и настройки окружения (Пошаговый гайд)
@@ -55,3 +63,4 @@
 Запустите PowerShell от имени администратора и выполните:
 ```powershell
 C:\Android\cmdline-tools\latest\bin\sdkmanager.bat "platform-tools" "emulator" "platforms;android-34" "system-images/android-34/google_apis/x86_64"
+
